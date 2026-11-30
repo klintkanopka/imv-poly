@@ -1,0 +1,31 @@
+"check","observed","criterion","pass"
+"K = 2: imv_c = imv_t = imv.binary (default and legacy weights, single- and two-stage)",3.83026943495679e-15,"< 1e-12",TRUE
+"permutation: imv_c invariant (default single- and two-stage, legacy)",8.32667268468867e-17,"< 1e-12",TRUE
+"permutation: imv_t changes under every non-reversal relabeling",0.00768033051524582,"> 1e-6",TRUE
+"reversal: imv_t (default) invariant",1.38777878078145e-17,"< 1e-12",TRUE
+"reversal: imv_t with pairs weights (components) invariant",6.93889390390723e-18,"< 1e-12",TRUE
+"reversal: imv_t (legacy, category counts) not invariant",0.0570353669975601,"> 1e-6",TRUE
+"collapse, middle: omega_c (default) / omega",0.997237756169325,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, middle: omega_t (default) / omega",0.997216520001767,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, middle: omega_t (pairs weights, components) / omega",0.997216863234276,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, middle: omega_c (legacy) / omega vs fa/(1+fa) + fb/(1+fb)",0.664817427651898,"converges 0.6667 (tol 0.02)",TRUE
+"collapse, middle: omega_t (legacy) / omega vs 1",0.999974567968422,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, top: omega_c (default) / omega",1.00408955586462,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, top: omega_t (default) / omega",0.999983793816856,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, top: omega_t (pairs weights, components) / omega",0.999929646763177,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, top: omega_c (legacy) / omega vs fa/(1+fa) + fb/(1+fb)",0.669405312990691,"converges 0.6667 (tol 0.02)",TRUE
+"collapse, top: omega_t (legacy) / omega vs N0/(N0+N1)",0.499489353621258,"converges 0.4995 (tol 0.02)",TRUE
+"collapse, bottom: omega_c (default) / omega",1.0024636462799,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, bottom: omega_t (default) / omega",0.999983011929783,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, bottom: omega_t (pairs weights, components) / omega",0.999929594679892,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, bottom: omega_c (legacy) / omega vs fa/(1+fa) + fb/(1+fb)",0.668311223483912,"converges 0.6667 (tol 0.02)",TRUE
+"collapse, bottom: omega_t (legacy) / omega vs 1",1.00000004502782,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, K = 5 bottom: K = 5 omega_t (default) / its K = 4 value",0.999997288951571,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, K = 5 bottom: K = 5 omega_c (default) / its K = 4 value",1.00008739076827,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, K = 5 middle: K = 5 omega_t (default) / its K = 4 value",0.999307334745482,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, K = 5 middle: K = 5 omega_c (default) / its K = 4 value",0.99903121767696,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, K = 5 top: K = 5 omega_t (default) / its K = 4 value",1.00000937061635,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, K = 5 top: K = 5 omega_c (default) / its K = 4 value",0.999945064136755,"converges 1.0000 (tol 0.02)",TRUE
+"collapse, K = 5 middle: K = 5 omega_t (pairs weights) / its K = 4 value",1.28703052708023,"does not converge 1.0000 (tol 0.02)",TRUE
+"collapse, K = 5 top: K = 5 omega_t (legacy) / its K = 4 value",0.603075077774511,"does not converge 1.0000 (tol 0.02)",TRUE
+"collapse, unbalanced middle: omega_c (legacy) / omega vs fa/(1+fa) + fb/(1+fb)",0.648397074162079,"within tol 0.6600 (tol 0.02)",TRUE

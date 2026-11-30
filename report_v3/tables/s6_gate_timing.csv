@@ -1,0 +1,11 @@
+"case","part","N","J","K","seconds"
+"S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","A",500,10,3,5.659
+"S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","A",500,10,3,5.79
+"S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","A",500,25,5,26.844
+"S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","A",2500,10,3,9.543
+"S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","A",2500,25,7,130.257
+"S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","A",2500,25,5,42.592
+"S4 nolte_2017_hlq_social_support","C",1055,5,NA,5.236
+"S4 bacon_2025_phq9","C",518,9,NA,8.838
+"S4 imos_2009","C",565,6,NA,9.702
+"Part B rep 1","B",10000,5,4,2.827

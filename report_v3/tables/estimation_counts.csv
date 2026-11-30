@@ -1,0 +1,7 @@
+"study","fits","n","refits","at_cap","not_converged","failed","units_with_cap"
+"S1 (E4)","known theta",42000,NA,NA,0,NA,NA
+"S2","full data",57600,1,7,7,0,7
+"S2","fold",288000,388,463,463,0,283
+"S3","fold",48000,0,0,0,0,0
+"S4","full data",4704,NA,91,91,7,77
+"S4","fold",23520,5,468,468,0,126

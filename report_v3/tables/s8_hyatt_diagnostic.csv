@@ -1,0 +1,3 @@
+"table","ncycles","converged","iterations","logLik_gpcm","logLik_grm","pearson_aligned","spearman_aligned","seconds"
+"hyatt_2023_aggression_aeq",2000,FALSE,2000,-65874.3833759891,-65243.3579970583,0.533693015468984,0.569353972216753,225.518
+"hyatt_2023_aggression_aeq",20000,TRUE,2644,-65874.3577655828,-65243.3579970583,0.533687097181054,0.569208170367629,141.473

@@ -1,0 +1,52 @@
+replayed old-versus-new datasets: 198 (stored 198), max |omega_c - stored| = 5.00e-16
+                                                        set n_datasets
+K = 2 identity                               K = 2 identity         25
+old versus new                               old versus new        198
+pair symmetry                                 pair symmetry          1
+permutation (identity labels) permutation (identity labels)          2
+permutation (relabelled)           permutation (relabelled)         40
+reversal                                           reversal          2
+reversal (reversed)                     reversal (reversed)          2
+                                   omega_c      omega_t
+K = 2 identity                3.427952e-13 3.427952e-13
+old versus new                5.575262e-13 3.274603e-13
+pair symmetry                 5.440093e-15 7.410739e-14
+permutation (identity labels) 2.822742e-14 1.257397e-13
+permutation (relabelled)      2.833844e-14 1.739442e-13
+reversal                      5.270784e-14 1.609823e-14
+reversal (reversed)           5.273559e-14 1.609823e-14
+                              omega_c_legacy_vs_either_2s
+K = 2 identity                               3.427952e-13
+old versus new                               4.133083e-13
+pair symmetry                                5.440093e-15
+permutation (identity labels)                1.498801e-14
+permutation (relabelled)                     1.504352e-14
+reversal                                     1.169065e-13
+reversal (reversed)                          1.169065e-13
+                              omega_t_legacy_vs_category pair_components
+K = 2 identity                              3.427952e-13    3.427952e-13
+old versus new                              3.859413e-13    6.169509e-13
+pair symmetry                               8.343326e-14    5.817569e-14
+permutation (identity labels)               1.758940e-13    4.057865e-13
+permutation (relabelled)                    2.064737e-13    4.057865e-13
+reversal                                    6.251943e-15    3.392842e-13
+reversal (reversed)                         6.905587e-14    3.392842e-13
+                              cut_components       binary
+K = 2 identity                  3.427952e-13 3.424865e-13
+old versus new                  6.000200e-13           NA
+pair symmetry                   3.220757e-13           NA
+permutation (identity labels)   3.007872e-13           NA
+permutation (relabelled)        3.007872e-13           NA
+reversal                        7.563394e-14           NA
+reversal (reversed)             7.563394e-14           NA
+
+Attaching package: ‘testthat’
+
+The following object is masked _by_ ‘.GlobalEnv’:
+
+    compare
+
+imv-paper: ................................................................................
+
+══ DONE ════════════════════════════════════════════════════════════════════════
+G2: 270 datasets (replay check 5.0e-16); largest difference 6.17e-13 (tolerance 1e-12): pass. test-imv-paper.R: pass

@@ -1,0 +1,13 @@
+"dgm","c","scheme","increases_omega_c1","increases_omega_c2","increases_omega_t"
+"gpcm",0,"extremes_inward",2,2,4
+"grm",0,"extremes_inward",2,2,4
+"gpcm",1.5,"extremes_inward",2,2,2
+"grm",1.5,"extremes_inward",2,2,2
+"gpcm",0,"middle_outward",3,3,0
+"grm",0,"middle_outward",3,3,0
+"gpcm",1.5,"middle_outward",3,3,4
+"grm",1.5,"middle_outward",4,4,4
+"gpcm",0,"most_frequent",0,0,2
+"grm",0,"most_frequent",0,0,2
+"gpcm",1.5,"most_frequent",1,1,0
+"grm",1.5,"most_frequent",1,1,0

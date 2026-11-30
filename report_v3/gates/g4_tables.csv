@@ -1,0 +1,20 @@
+"table","rows","max_abs_change","column","at","max_abs_change_mc_columns","mc_column","mc_halfwidth_at","rows_change_above_mc"
+"collapse_convergence",23,6.29997259915527e-08,"r_omega_c_either_2s","bottom | -8 | 0",NA,NA,NA,NA
+"collapse_convergence_k5",24,3.83724819297271e-06,"r_omega_t_category","top | -1.5 | -0.5 | 0.5 | 9",NA,NA,NA,NA
+"collapse_limits",24,3.83724819297271e-06,"ratio_smallest_f","K = 5 top | K = 5 omega_t (legacy) / its K = 4 value",NA,NA,NA,NA
+"e1_summary",168,0,"omega_c1","gpcm | 3 | extremes_swap | CTT -> gpcm",0,"omega_c1",0.0021979558310225,0
+"e2_items",36,1.09366720020543e-09,"omega_c2","gpcm | 7 | 2.5",NA,NA,NA,NA
+"e2_components",552,5.0424032969898e-09,"imv","gpcm | 7 | 2.5 | pair | 0 | 6",NA,NA,NA,NA
+"e2_sign_regions",18,1.01942369823416e-09,"gpcm_c2_minus_t","7 | 2.5",NA,NA,NA,NA
+"e2_fitted",18,3.77709398480253e-10,"omega_c2","gpcm | 7 | 2",3.77709398480253e-10,"omega_c2",0.00025474029046875,0
+"e2_decomposition",36,1.09366720020543e-09,"omega_c2","gpcm | 7 | 2.5",NA,NA,NA,NA
+"e2_component_gap",75,2.61684410078622e-09,"gpcm_smooth","threshold | 1",NA,NA,NA,NA
+"e3_merged_items",60,6.50140011271283e-12,"omega_c2","gpcm | 1.5 | most_frequent | 3",NA,NA,NA,NA
+"e3_surviving_thresholds",240,8.49910072875382e-12,"imv","gpcm | 1.5 | extremes_inward | 7 | 5",NA,NA,NA,NA
+"e3_monotonicity",12,0,"increases_omega_c1","gpcm | 0 | extremes_inward",NA,NA,NA,NA
+"e4_summary",168,2.99040403550777e-09,"rel_sd","grm_c1.5 | fitted | omega_c(2) | 100",1.41105016560061e-10,"mean",0.0021271157830873,0
+"e4_scaling",24,2.99040403550777e-09,"rel_sd_N100","grm_c1.5 | fitted | omega_c(2)",NA,NA,NA,NA
+"e4_empty_categories",21,0,"frac_reps_empty_train_cat","gpcm_c0 | 100",NA,NA,NA,NA
+"e5_design",21,0,"info","-0.5",NA,NA,NA,NA
+"e5_summary",504,0,"mean","gpcm | -0.5 | true_c1",0,"mean",0.00165814919146949,0
+"e5_sign_rule",42,0,"wprev_pairs","grm | -0.5",NA,NA,NA,NA

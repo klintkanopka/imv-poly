@@ -1,0 +1,44 @@
+                                     dataset   kind       seed   N  J J_dich
+1                         powell_2018_affect merged 1437470316 523  5      0
+2     hoai_2026_instructional_design_quality merged  587184699 580  5      0
+3                hoai_2026_teaching_presence merged  953705012 580  5      0
+4 darkfactorfrench_pischel_2026_worldview_cj merged  654245434 506  6      0
+5                                  imos_2017  mixed 1735271798 615  6      1
+6                        hellstrom_2019_psqi  mixed  203702913 632 13      8
+7                        florida_twins_media  mixed 1643367650 608 11      5
+8                     goldberg_2018_spa_spey  mixed 1965016823 711 12      2
+  items_merged         K min_category_count response_rate
+1            1       3,4                 18     1.0000000
+2            4         4                 58     1.0000000
+3            3         4                 50     1.0000000
+4            1       4,5                  8     1.0000000
+5            4 2,5,6,7,8                  5     1.0000000
+6            0       2,4                  8     0.4969572
+7            0       2,4                 34     0.9437799
+8            1       2,3                  8     0.9681200
+     kind comparison   index max_abs_diff
+1  merged   ctt_gpcm omega_c            0
+2   mixed   ctt_gpcm omega_c            0
+3  merged    ctt_grm omega_c            0
+4   mixed    ctt_grm omega_c            0
+5  merged    ctt_nrm omega_c            0
+6   mixed    ctt_nrm omega_c            0
+7  merged   gpcm_grm omega_c            0
+8   mixed   gpcm_grm omega_c            0
+9  merged   gpcm_nrm omega_c            0
+10  mixed   gpcm_nrm omega_c            0
+11 merged    grm_nrm omega_c            0
+12  mixed    grm_nrm omega_c            0
+13 merged   ctt_gpcm omega_t            0
+14  mixed   ctt_gpcm omega_t            0
+15 merged    ctt_grm omega_t            0
+16  mixed    ctt_grm omega_t            0
+17 merged    ctt_nrm omega_t            0
+18  mixed    ctt_nrm omega_t            0
+19 merged   gpcm_grm omega_t            0
+20  mixed   gpcm_grm omega_t            0
+21 merged   gpcm_nrm omega_t            0
+22  mixed   gpcm_nrm omega_t            0
+23 merged    grm_nrm omega_t            0
+24  mixed    grm_nrm omega_t            0
+G1b: 8 tables compared (0 failed to run); 96 of 96 cells agree to 1e-08; largest difference 0.00e+00

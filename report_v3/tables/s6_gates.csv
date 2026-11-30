@@ -1,0 +1,95 @@
+"gate","case","quantity","n","max_abs_diff","na_mismatch","tolerance","pass"
+"M1","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","grm: posterior mean vs fscores EAP",500,1.33226762955019e-15,0,1e-06,TRUE
+"M1 (report)","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","grm: posterior SD vs fscores SE",500,6.10622663543836e-15,0,1e-06,NA
+"M1","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","gpcm: posterior mean vs fscores EAP",500,1.33226762955019e-15,0,1e-06,TRUE
+"M1 (report)","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","gpcm: posterior SD vs fscores SE",500,6.21724893790088e-15,0,1e-06,NA
+"M1","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","nrm: posterior mean vs fscores EAP",500,1.77635683940025e-15,0,1e-06,TRUE
+"M1 (report)","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","nrm: posterior SD vs fscores SE",500,4.9960036108132e-15,0,1e-06,NA
+"M2","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","default and pooled estimates vs task file",56,0,0,1e-10,TRUE
+"M2","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","fold-item values vs task file",700,0,0,1e-10,TRUE
+"M2","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","fold-item n vs task file",700,0,0,0,TRUE
+"M3","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","point-mass marginal vs plug-in at known theta: probabilities",30,0,0,1e-12,TRUE
+"M3","S2 c013 r1 (grm N=500 J=10 K=3 symmetric)","point-mass marginal vs plug-in at known theta: IMV(CTT, model), c and t",60,0,0,1e-12,TRUE
+"M1","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","grm: posterior mean vs fscores EAP",500,1.33226762955019e-15,0,1e-06,TRUE
+"M1 (report)","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","grm: posterior SD vs fscores SE",500,5.32907051820075e-15,0,1e-06,NA
+"M1","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","gpcm: posterior mean vs fscores EAP",500,1.77635683940025e-15,0,1e-06,TRUE
+"M1 (report)","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","gpcm: posterior SD vs fscores SE",500,4.10782519111308e-15,0,1e-06,NA
+"M1","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","nrm: posterior mean vs fscores EAP",500,1.55431223447522e-15,0,1e-06,TRUE
+"M1 (report)","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","nrm: posterior SD vs fscores SE",500,4.88498130835069e-15,0,1e-06,NA
+"M2","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","default and pooled estimates vs task file",56,0,0,1e-10,TRUE
+"M2","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","fold-item values vs task file",700,0,0,1e-10,TRUE
+"M2","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","fold-item n vs task file",700,0,0,0,TRUE
+"M3","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","point-mass marginal vs plug-in at known theta: probabilities",30,0,0,1e-12,TRUE
+"M3","S2 c061 r1 (gpcm N=500 J=10 K=3 symmetric)","point-mass marginal vs plug-in at known theta: IMV(CTT, model), c and t",60,0,0,1e-12,TRUE
+"M1","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","grm: posterior mean vs fscores EAP",500,1.77635683940025e-15,0,1e-06,TRUE
+"M1 (report)","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","grm: posterior SD vs fscores SE",500,7.49400541621981e-15,0,1e-06,NA
+"M1","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","gpcm: posterior mean vs fscores EAP",500,1.77635683940025e-15,0,1e-06,TRUE
+"M1 (report)","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","gpcm: posterior SD vs fscores SE",500,5.99520433297585e-15,0,1e-06,NA
+"M1","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","nrm: posterior mean vs fscores EAP",500,1.77635683940025e-15,0,1e-06,TRUE
+"M1 (report)","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","nrm: posterior SD vs fscores SE",500,9.49240686054509e-15,0,1e-06,NA
+"M2","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","default and pooled estimates vs task file",56,0,0,1e-10,TRUE
+"M2","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","fold-item values vs task file",1750,0,0,1e-10,TRUE
+"M2","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","fold-item n vs task file",1750,0,0,0,TRUE
+"M3","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","point-mass marginal vs plug-in at known theta: probabilities",75,0,0,1e-12,TRUE
+"M3","S2 c021 r2 (grm N=500 J=25 K=5 symmetric)","point-mass marginal vs plug-in at known theta: IMV(CTT, model), c and t",150,0,0,1e-12,TRUE
+"M1","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","grm: posterior mean vs fscores EAP",2500,1.77635683940025e-15,0,1e-06,TRUE
+"M1 (report)","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","grm: posterior SD vs fscores SE",2500,6.21724893790088e-15,0,1e-06,NA
+"M1","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","gpcm: posterior mean vs fscores EAP",2500,1.77635683940025e-15,0,1e-06,TRUE
+"M1 (report)","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","gpcm: posterior SD vs fscores SE",2500,5.55111512312578e-15,0,1e-06,NA
+"M1","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","nrm: posterior mean vs fscores EAP",2500,1.55431223447522e-15,0,1e-06,TRUE
+"M1 (report)","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","nrm: posterior SD vs fscores SE",2500,5.88418203051333e-15,0,1e-06,NA
+"M2","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","default and pooled estimates vs task file",56,0,0,1e-10,TRUE
+"M2","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","fold-item values vs task file",700,0,0,1e-10,TRUE
+"M2","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","fold-item n vs task file",700,0,0,0,TRUE
+"M3","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","point-mass marginal vs plug-in at known theta: probabilities",30,0,0,1e-12,TRUE
+"M3","S2 c085 r1 (gpcm N=2500 J=10 K=3 symmetric)","point-mass marginal vs plug-in at known theta: IMV(CTT, model), c and t",60,0,0,1e-12,TRUE
+"M1","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","grm: posterior mean vs fscores EAP",2500,4.44089209850063e-15,0,1e-06,TRUE
+"M1 (report)","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","grm: posterior SD vs fscores SE",2500,9.82547376793264e-15,0,1e-06,NA
+"M1","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","gpcm: posterior mean vs fscores EAP",2500,4.88498130835069e-15,0,1e-06,TRUE
+"M1 (report)","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","gpcm: posterior SD vs fscores SE",2500,1.54876111935209e-14,0,1e-06,NA
+"M1","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","nrm: posterior mean vs fscores EAP",2500,4.44089209850063e-15,0,1e-06,TRUE
+"M1 (report)","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","nrm: posterior SD vs fscores SE",2500,1.48769885299771e-14,0,1e-06,NA
+"M2","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","default and pooled estimates vs task file",56,0,0,1e-10,TRUE
+"M2","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","fold-item values vs task file",1750,0,0,1e-10,TRUE
+"M2","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","fold-item n vs task file",1750,0,0,0,TRUE
+"M3","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","point-mass marginal vs plug-in at known theta: probabilities",75,0,0,1e-12,TRUE
+"M3","S2 c048 r1 (grm N=2500 J=25 K=7 skewed)","point-mass marginal vs plug-in at known theta: IMV(CTT, model), c and t",150,0,0,1e-12,TRUE
+"M1","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","grm: posterior mean vs fscores EAP",2500,2.66453525910038e-15,0,1e-06,TRUE
+"M1 (report)","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","grm: posterior SD vs fscores SE",2500,1.03805852802452e-14,0,1e-06,NA
+"M1","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","gpcm: posterior mean vs fscores EAP",2500,2.44249065417534e-15,0,1e-06,TRUE
+"M1 (report)","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","gpcm: posterior SD vs fscores SE",2500,7.32747196252603e-15,0,1e-06,NA
+"M1","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","nrm: posterior mean vs fscores EAP",2500,2.66453525910038e-15,0,1e-06,TRUE
+"M1 (report)","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","nrm: posterior SD vs fscores SE",2500,8.99280649946377e-15,0,1e-06,NA
+"M2","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","default and pooled estimates vs task file",56,0,0,1e-10,TRUE
+"M2","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","fold-item values vs task file",1750,0,0,1e-10,TRUE
+"M2","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","fold-item n vs task file",1750,0,0,0,TRUE
+"M3","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","point-mass marginal vs plug-in at known theta: probabilities",75,0,0,1e-12,TRUE
+"M3","S2 c093 r2 (gpcm N=2500 J=25 K=5 symmetric)","point-mass marginal vs plug-in at known theta: IMV(CTT, model), c and t",150,0,0,1e-12,TRUE
+"M1","S4 nolte_2017_hlq_social_support","grm: posterior mean vs fscores EAP",1055,1.33226762955019e-15,0,1e-06,TRUE
+"M1 (report)","S4 nolte_2017_hlq_social_support","grm: posterior SD vs fscores SE",1055,7.7715611723761e-15,0,1e-06,NA
+"M1","S4 nolte_2017_hlq_social_support","gpcm: posterior mean vs fscores EAP",1055,1.77635683940025e-15,0,1e-06,TRUE
+"M1 (report)","S4 nolte_2017_hlq_social_support","gpcm: posterior SD vs fscores SE",1055,8.93729534823251e-15,0,1e-06,NA
+"M1","S4 nolte_2017_hlq_social_support","nrm: posterior mean vs fscores EAP",1055,1.33226762955019e-15,0,1e-06,TRUE
+"M1 (report)","S4 nolte_2017_hlq_social_support","nrm: posterior SD vs fscores SE",1055,7.43849426498855e-15,0,1e-06,NA
+"M2","S4 nolte_2017_hlq_social_support","table values vs S4 file",24,0,0,1e-10,TRUE
+"M2","S4 nolte_2017_hlq_social_support","pooled item values (c1, c2, t) vs S4 file",90,0,0,1e-10,TRUE
+"M2","S4 nolte_2017_hlq_social_support","fold-item values vs S4 file",300,0,0,1e-10,TRUE
+"M1","S4 bacon_2025_phq9","grm: posterior mean vs fscores EAP",518,1.33226762955019e-15,0,1e-06,TRUE
+"M1 (report)","S4 bacon_2025_phq9","grm: posterior SD vs fscores SE",518,8.10462807976364e-15,0,1e-06,NA
+"M1","S4 bacon_2025_phq9","gpcm: posterior mean vs fscores EAP",518,1.55431223447522e-15,0,1e-06,TRUE
+"M1 (report)","S4 bacon_2025_phq9","gpcm: posterior SD vs fscores SE",518,7.49400541621981e-15,0,1e-06,NA
+"M1","S4 bacon_2025_phq9","nrm: posterior mean vs fscores EAP",518,1.55431223447522e-15,0,1e-06,TRUE
+"M1 (report)","S4 bacon_2025_phq9","nrm: posterior SD vs fscores SE",518,7.38298311375729e-15,0,1e-06,NA
+"M2","S4 bacon_2025_phq9","table values vs S4 file",24,0,0,1e-10,TRUE
+"M2","S4 bacon_2025_phq9","pooled item values (c1, c2, t) vs S4 file",162,0,0,1e-10,TRUE
+"M2","S4 bacon_2025_phq9","fold-item values vs S4 file",540,0,0,1e-10,TRUE
+"M1","S4 imos_2009","grm: posterior mean vs fscores EAP",565,1.33226762955019e-15,0,1e-06,TRUE
+"M1 (report)","S4 imos_2009","grm: posterior SD vs fscores SE",565,4.6074255521944e-15,0,1e-06,NA
+"M1","S4 imos_2009","gpcm: posterior mean vs fscores EAP",565,1.33226762955019e-15,0,1e-06,TRUE
+"M1 (report)","S4 imos_2009","gpcm: posterior SD vs fscores SE",565,5.82867087928207e-15,0,1e-06,NA
+"M1","S4 imos_2009","nrm: posterior mean vs fscores EAP",565,1.33226762955019e-15,0,1e-06,TRUE
+"M1 (report)","S4 imos_2009","nrm: posterior SD vs fscores SE",565,4.6074255521944e-15,0,1e-06,NA
+"M2","S4 imos_2009","table values vs S4 file",24,0,0,1e-10,TRUE
+"M2","S4 imos_2009","pooled item values (c1, c2, t) vs S4 file",108,0,0,1e-10,TRUE
+"M2","S4 imos_2009","fold-item values vs S4 file",360,0,0,1e-10,TRUE
+"smoke","Part B rep 1","item 5 pooled IMV(true, mis), t: plugin 0.3582, marginal -0.04591, known -0.08278",29946,NA,NA,NA,TRUE

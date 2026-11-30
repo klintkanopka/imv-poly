@@ -1,0 +1,33 @@
+"index","quantity","scope","group","cells","rho"
+"omega_t","advantage (generating minus other, Pearson r with true theta)","all 96 cells","all",96,0.752224633749322
+"omega_t","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 3, skewed",16,-0.279411764705882
+"omega_t","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 3, symmetric",16,-0.247058823529412
+"omega_t","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 5, skewed",16,0.297058823529412
+"omega_t","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 5, symmetric",16,-0.382352941176471
+"omega_t","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 7, skewed",16,0.691176470588235
+"omega_t","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 7, symmetric",16,-0.452941176470588
+"omega_t","advantage (generating minus other, Pearson r with true theta)","after removing generating model x K x profile means","all",96,0.348711340206186
+"omega_t","1 - between-model Pearson r","all 96 cells","all",96,0.750746066196419
+"omega_t","1 - between-model Pearson r","within K x profile","K = 3, skewed",16,-0.267647058823529
+"omega_t","1 - between-model Pearson r","within K x profile","K = 3, symmetric",16,-0.314705882352941
+"omega_t","1 - between-model Pearson r","within K x profile","K = 5, skewed",16,0.191176470588235
+"omega_t","1 - between-model Pearson r","within K x profile","K = 5, symmetric",16,-0.105882352941176
+"omega_t","1 - between-model Pearson r","within K x profile","K = 7, skewed",16,0.529411764705882
+"omega_t","1 - between-model Pearson r","within K x profile","K = 7, symmetric",16,-0.370588235294118
+"omega_t","1 - between-model Pearson r","after removing generating model x K x profile means","all",96,0.381321215409658
+"omega_c","advantage (generating minus other, Pearson r with true theta)","all 96 cells","all",96,0.58665219750407
+"omega_c","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 3, skewed",16,-0.452941176470588
+"omega_c","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 3, symmetric",16,-0.238235294117647
+"omega_c","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 5, skewed",16,0.00588235294117647
+"omega_c","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 5, symmetric",16,-0.435294117647059
+"omega_c","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 7, skewed",16,-0.276470588235294
+"omega_c","advantage (generating minus other, Pearson r with true theta)","within K x profile","K = 7, symmetric",16,-0.467647058823529
+"omega_c","advantage (generating minus other, Pearson r with true theta)","after removing generating model x K x profile means","all",96,-0.104896907216495
+"omega_c","1 - between-model Pearson r","all 96 cells","all",96,0.579476397178513
+"omega_c","1 - between-model Pearson r","within K x profile","K = 3, skewed",16,-0.426470588235294
+"omega_c","1 - between-model Pearson r","within K x profile","K = 3, symmetric",16,-0.205882352941176
+"omega_c","1 - between-model Pearson r","within K x profile","K = 5, skewed",16,-0.0235294117647059
+"omega_c","1 - between-model Pearson r","within K x profile","K = 5, symmetric",16,-0.152941176470588
+"omega_c","1 - between-model Pearson r","within K x profile","K = 7, skewed",16,-0.341176470588235
+"omega_c","1 - between-model Pearson r","within K x profile","K = 7, symmetric",16,-0.4
+"omega_c","1 - between-model Pearson r","after removing generating model x K x profile means","all",96,-0.163334237655996

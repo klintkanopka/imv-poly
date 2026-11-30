@@ -1,0 +1,56 @@
+                          dataset    source       seed   N  J   K
+1                           sim01 simulated       9201 500 10   3
+2                           sim02 simulated       9202 500 10   3
+3                           sim03 simulated       9203 500 10   3
+4                           sim04 simulated       9204 500 10   5
+5                           sim05 simulated       9205 500 10   5
+6                           sim06 simulated       9206 500 10   5
+7                           sim07 simulated       9207 300 10   5
+8                           sim08 simulated       9208 500 10   7
+9                           sim09 simulated       9209 500 10   7
+10                          sim10 simulated       9210 800  6   7
+11 wang_2026_behavioral_intention       irw 1538055287 500  5   5
+12    qin_2025_tourism_experience       irw  230860898 547  5   6
+13     PeSCBCSCe_Novak_2020_SCBCS       irw  690061709 572  5   7
+14   ghanbari_2016_helma_appraise       irw 1463210299 582  5   5
+15        ghanbari_2016_helma_use       irw 1990876145 582  5   5
+16                    feng2026_ec       irw 1384209753 587  5 4,5
+17                 mpsycho_condom       irw 1809378105 500  6   4
+18                    xu_2023_oic       irw  293397048 513  6   7
+19       wang_2025_growth_mindset       irw  782437907 516  6   6
+20       yoshimura_2026_isu_scale       irw 1555424720 522  6   5
+   min_category_count response_rate
+1                  59     1.0000000
+2                   9     1.0000000
+3                  46     1.0000000
+4                  36     1.0000000
+5                  12     1.0000000
+6                  38     0.9038000
+7                  23     0.9096667
+8                   6     1.0000000
+9                   6     1.0000000
+10                 15     1.0000000
+11                 18     1.0000000
+12                 21     1.0000000
+13                 12     1.0000000
+14                 26     1.0000000
+15                 22     1.0000000
+16                 12     0.9996593
+17                 40     1.0000000
+18                 11     1.0000000
+19                 20     1.0000000
+20                 30     1.0000000
+   comparison   index max_abs_diff
+1    ctt_gpcm omega_c            0
+2     ctt_grm omega_c            0
+3     ctt_nrm omega_c            0
+4    gpcm_grm omega_c            0
+5    gpcm_nrm omega_c            0
+6     grm_nrm omega_c            0
+7    ctt_gpcm omega_t            0
+8     ctt_grm omega_t            0
+9     ctt_nrm omega_t            0
+10   gpcm_grm omega_t            0
+11   gpcm_nrm omega_t            0
+12    grm_nrm omega_t            0
+G1: 20 datasets compared (0 failed to run); 240 of 240 (dataset, comparison, index) cells agree to 1e-08; largest difference 0.00e+00

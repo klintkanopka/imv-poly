@@ -1,0 +1,25 @@
+"sequence","quantity","limit","ratio_end_of_brief_grid","f_end_of_brief_grid","ratio_smallest_f","f_smallest","extrapolated_limit","expected","pass"
+"middle","omega_c (default) / omega",1,1.0011371496516,0.00216,1.00057410843286,0.00045,0.998578488281502,"converges",TRUE
+"middle","omega_t (default) / omega",1,1.00592082603746,0.00216,1.00208307307866,0.00045,0.999506033659998,"converges",TRUE
+"middle","omega_t (pairs weights, components) / omega",1,1.00591297877103,0.00216,1.0020725905357,0.00045,0.999499231228846,"converges",TRUE
+"middle","omega_c (legacy) / omega vs fa/(1+fa) + fb/(1+fb)",0.666662870113811,0.670850658147608,0.00216,0.667757194291941,0.00045,0.665708437920376,"converges",TRUE
+"middle","omega_t (legacy) / omega vs 1",1,1.00005104547531,0.00216,1.0000037479239,0.00045,0.999981839202734,"converges",TRUE
+"top","omega_c (default) / omega",1,0.968069457024643,0.00422,0.996941994294157,0.00064,1.00615643366425,"converges",TRUE
+"top","omega_t (default) / omega",1,0.991634584802692,0.00422,0.998722974094264,0.00064,0.999981884180274,"converges",TRUE
+"top","omega_t (pairs weights, components) / omega",1,0.983483445749751,0.00422,0.997448365445974,0.00064,0.99992013619747,"converges",TRUE
+"top","omega_c (legacy) / omega vs fa/(1+fa) + fb/(1+fb)",0.66666628215973,0.652588465101585,0.00422,0.665705418279773,0.00064,0.670785167911589,"converges",TRUE
+"top","omega_t (legacy) / omega vs N0/(N0+N1)",0.500805515529939,0.502350485191745,0.00422,0.500844821626417,0.00064,0.500777876731141,"converges",TRUE
+"bottom","omega_c (default) / omega",1,0.971862832267886,0.004095,0.99716123211766,0.00059,1.00000228361128,"converges",TRUE
+"bottom","omega_t (default) / omega",1,0.991880102730519,0.004095,0.998822836200311,0.00059,0.999989831229597,"converges",TRUE
+"bottom","omega_t (pairs weights, components) / omega",1,0.983964561936337,0.004095,0.997647101974813,0.00059,0.999925917287165,"converges",TRUE
+"bottom","omega_c (legacy) / omega vs fa/(1+fa) + fb/(1+fb)",0.666666212426964,0.655042647248987,0.004095,0.665763642562541,0.00059,0.666591390597097,"converges",TRUE
+"bottom","omega_t (legacy) / omega vs 1",1,0.99182240141964,0.004095,0.998818711342177,0.00059,0.999991888999951,"converges",TRUE
+"K = 5 bottom","K = 5 omega_t (default) / its K = 4 value",1,0.997977999716057,0.0014,0.999720350767404,0.00019,0.999990884879679,"converges",TRUE
+"K = 5 bottom","K = 5 omega_c (default) / its K = 4 value",1,0.998321978706229,0.0014,0.999744064650245,0.00019,0.999876929115871,"converges",TRUE
+"K = 5 middle","K = 5 omega_t (default) / its K = 4 value",1,1.00516934979676,0.00219,1.0005608776594,0.00043,0.997570971501536,"converges",TRUE
+"K = 5 middle","K = 5 omega_c (default) / its K = 4 value",1,0.99969847246821,0.00219,0.999879186316717,0.00043,0.999887108248034,"converges",TRUE
+"K = 5 top","K = 5 omega_t (default) / its K = 4 value",1,0.997982637162533,0.00141,0.999644470345178,0.000245,0.999991134050851,"converges",TRUE
+"K = 5 top","K = 5 omega_c (default) / its K = 4 value",1,0.998180218628095,0.00141,0.999635948016662,0.000245,1.00003067000313,"converges",TRUE
+"K = 5 middle","K = 5 omega_t (pairs weights) / its K = 4 value",1,1.29291139968009,0.00219,1.28927857002817,0.00043,1.28527502513974,"does not converge",TRUE
+"K = 5 top","K = 5 omega_t (legacy) / its K = 4 value",1,0.606534855264361,0.00141,0.60339267999041,0.000245,0.602384910499718,"does not converge",TRUE
+"unbalanced middle","omega_c (legacy) / omega vs fa/(1+fa) + fb/(1+fb)",0.660149635118241,NA,NA,0.648416039135835,0.004025,NA,"within tol",TRUE

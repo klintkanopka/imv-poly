@@ -1,0 +1,39 @@
+# config.sh -- every cluster-specific setting for the Slurm runs (studies S2, S3,
+# S4, S6 and S8). Copy to hpc/config.sh (gitignored: it holds your account) and
+# edit that copy:
+#   cp hpc/config.sh.example hpc/config.sh
+# All other hpc/ scripts read it.
+
+# ---- account and paths: FILL THESE IN ---------------------------------------
+export TORCH_ACCOUNT="__SET_ME__"          # Slurm --account to charge
+export TORCH_PARTITION=""                  # Slurm --partition; empty = cluster default
+export KANOPKALAB="${KANOPKALAB:-__SET_ME__}" # folder holding bin/notify-slack, an executable that takes
+                                           # one message argument and posts it (Slack or anything else);
+                                           # every job set ends with a job that calls it
+export P3_BASE="${P3_BASE:-$HOME/imv-poly}"   # the repository copy on the cluster
+# Per-task files and Slurm logs go to scratch; collected tables to $P3_BASE/report_v3:
+export SCRATCH_BASE="${SCRATCH_BASE:-${SCRATCH:-/scratch/$USER}/imv-poly}"
+
+# ---- R environment ------------------------------------------------------------
+# R_MODE=module:    the cluster's R module (default). On NYU Torch the r/4.5.1
+#                   module is an Apptainer wrapper that needs node-local temp
+#                   space, which login nodes lack: run setup_env.sh inside srun.
+# R_MODE=apptainer: a pinned rocker/r-ver container instead (fallback)
+export R_MODE="module"
+export R_VERSION="4.5.1"                   # local runs used 4.5.2
+export R_MODULE="r/${R_VERSION}"           # used when R_MODE=module
+export R_IMAGE="docker://rocker/r-ver:${R_VERSION}"
+export SIF="$P3_BASE/env/r-${R_VERSION}.sif"
+export R_LIBS_DIR="$P3_BASE/env/Rlib-${R_VERSION}"
+export MIRT_VERSION="1.47"                 # pinned; matches the local runs
+export TMPDIR="${TMPDIR:-$SCRATCH_BASE/tmp}" # fallback temp space for the module wrapper
+
+# ---- run shape -------------------------------------------------------------------
+export MAX_CONCURRENT=200                  # cap on simultaneously running array elements
+
+# ---- studies S2 and S3 (s23/, hpc/s23_submit.sh) ----------------------------------
+# hpc/s23_submit.sh has these defaults built in; set them here only to change them.
+# export S23_TASKS="$SCRATCH_BASE/tasks_v3"      # task files (scratch)
+# export S23_OUT="$P3_BASE/report_v3/data"       # collected tables
+# export WORKERS_S2=80 WORKERS_S3=10            # array elements of 8 cpus
+# export S23_WALLTIME="02:00:00" S23_MEM_PER_CPU="2G"

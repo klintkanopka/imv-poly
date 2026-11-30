@@ -1,0 +1,4 @@
+"file","test","nb","failed","skipped","error","warning"
+"test-imv-paper.R","fixture covers the two tables and six comparisons",8,0,FALSE,FALSE,0
+"test-imv-paper.R","default imv_c() reproduces the paper's omega_c (c1)",36,0,FALSE,FALSE,0
+"test-imv-paper.R","default imv_t() reproduces the paper's omega_t",36,0,FALSE,FALSE,0

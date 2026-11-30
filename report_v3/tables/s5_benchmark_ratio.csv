@@ -1,0 +1,5 @@
+"ratio","tables","q25","median","q75","match"
+"ratio_t",1568,0.73121676677328,1.10658964737783,1.51007801005466,"N, J and K (profiles averaged)"
+"ratio_c1",1568,0.910271496078007,1.55624799861013,2.3836338869146,"N, J and K (profiles averaged)"
+"ratio_t_with_skew",1568,0.691385961795275,1.06460448382863,1.47224646728105,"N, J, K and skewness (as before)"
+"ratio_c1_with_skew",1568,0.950463027106662,1.55878806873825,2.5929199054743,"N, J, K and skewness (as before)"

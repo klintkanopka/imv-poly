@@ -1,0 +1,17 @@
+"quantity","value"
+"tables included",1568
+"tables done in S4",1568
+"tables usable",1568
+"polytomous items (usable tables)",34991
+"items merged (usable tables)",3110
+"items made dichotomous",179
+"items dropped",30
+"responses recoded",8517
+"responses (all items)",79679780
+"model fits",28224
+"fits failed",7
+"fits not converged (cycle cap)",559
+"fold fits refitted (D7)",5
+"tables with any fit not converged",148
+"tables with items renamed (1..J)",35
+"tables subsampled to 10,000",168

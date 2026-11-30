@@ -1,0 +1,5 @@
+"table","block","respondents","items","items_answered","pearson_raw","spearman_raw","reflected"
+"hyatt_2023_aggression_aeq",1,587,16,"15 16",0.991827473951078,0.993158332102499,FALSE
+"hyatt_2023_aggression_aeq",2,335,66,"62 65 66",-0.984801730318579,-0.991727769697738,TRUE
+"hyatt_2023_aggression_aeq",3,322,27,"27",0.986726254293078,0.985333697558732,FALSE
+"hyatt_2023_aggression_aeq",4,308,31,"31",0.987977457495781,0.986339014389993,FALSE

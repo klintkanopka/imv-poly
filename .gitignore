@@ -1,0 +1,37 @@
+.DS_Store
+.Rhistory
+.Rproj.user/
+*.zip
+
+# Staged IRW tables (phase4/stage.R) and project R libraries (hpc/setup_env.sh)
+/data/
+/env/
+/results/
+logs/
+
+# Cluster settings: holds your Slurm account (copy hpc/config.sh.example)
+hpc/config.sh
+
+# Replicate-level and per-task results of the simulations. The collected files
+# that the figure, table and values scripts read are kept (listed below).
+report_v3/data/*
+!report_v3/data/partA_replication_summary.rds
+!report_v3/data/partB_items.rds
+!report_v3/data/partB0_boot_grm.rds
+!report_v3/data/e2_oracle.rds
+!report_v3/data/phase4_funnel.csv
+!report_v3/data/phase4_items.csv
+!report_v3/data/phase4_tables.csv
+!report_v3/data/s4_merge.csv
+!report_v3/data/phase5/
+report_v3/data/phase5/*
+!report_v3/data/phase5/exemplars.csv
+!report_v3/data/phase5/index5_excess_by_K.csv
+!report_v3/data/phase5/index5_rule_of_thumb.csv
+!report_v3/data/phase5/appendixB_items.csv
+!report_v3/data/phase5/index5_null_items.csv
+report_v3/clip_1e-6/data/
+report_v3/s4_pilot/d4_items.csv
+
+# Outputs of figures/make_v3.R, figures/values_v3.R and s6/values.R
+/manuscript/

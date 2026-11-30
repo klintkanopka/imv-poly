@@ -1,0 +1,41 @@
+"quantity","N","rate_old","rate_new"
+"Index 5 (negated)",250,0.28625,0.2859375
+"Index 5 (negated)",500,0.1303125,0.1303125
+"Index 5 (negated)",1000,0.05,0.05
+"Index 5 (negated)",2500,0.00677083333333333,0.00677083333333333
+"Index 6 (negated)",250,0.275729166666667,0.275520833333333
+"Index 6 (negated)",500,0.13,0.13
+"Index 6 (negated)",1000,0.05,0.05
+"Index 6 (negated)",2500,0.00666666666666667,0.00666666666666667
+"min adjacent (GRM profile)",250,0.925208333333334,0.956145833333333
+"min adjacent (GRM profile)",500,0.842604166666667,0.8834375
+"min adjacent (GRM profile)",1000,0.694270833333333,0.740208333333333
+"min adjacent (GRM profile)",2500,0.484791666666667,0.505104166666667
+"min adjacent (NRM profile)",250,0.955208333333333,0.968125
+"min adjacent (NRM profile)",500,0.885520833333333,0.950104166666667
+"min adjacent (NRM profile)",1000,0.7496875,0.820520833333333
+"min adjacent (NRM profile)",2500,0.50875,0.542395833333333
+"negative GRM boundary (bootstrap)",250,0.0328125,0.0153125
+"negative GRM boundary (bootstrap)",500,0.015625,0.0084375
+"negative GRM boundary (bootstrap)",1000,0.0075,0.0040625
+"negative GRM boundary (bootstrap)",2500,0.001875,0.00166666666666667
+"order recovery gap",250,0.8325,0.847604166666666
+"order recovery gap",500,0.7703125,0.795833333333333
+"order recovery gap",1000,0.735,0.7521875
+"order recovery gap",2500,0.683645833333334,0.70375
+"premium omega_c(1) (GPCM -> NRM)",250,0.34125,0.200416666666667
+"premium omega_c(1) (GPCM -> NRM)",500,0.4621875,0.332083333333334
+"premium omega_c(1) (GPCM -> NRM)",1000,0.617916666666667,0.524479166666667
+"premium omega_c(1) (GPCM -> NRM)",2500,0.816666666666667,0.801875
+"premium omega_c(1) (GRM -> NRM)",250,0.205729166666667,0.109895833333333
+"premium omega_c(1) (GRM -> NRM)",500,0.215625,0.131875
+"premium omega_c(1) (GRM -> NRM)",1000,0.214583333333333,0.171041666666667
+"premium omega_c(1) (GRM -> NRM)",2500,0.205416666666667,0.223333333333333
+"premium omega_t (GRM -> NRM)",250,0.303333333333333,0.242083333333333
+"premium omega_t (GRM -> NRM)",500,0.339583333333333,0.292291666666667
+"premium omega_t (GRM -> NRM)",1000,0.349791666666667,0.32875
+"premium omega_t (GRM -> NRM)",2500,0.355104166666667,0.358229166666666
+"weak NRM boundary (absolute)",250,0.945520833333333,0.9896875
+"weak NRM boundary (absolute)",500,0.851458333333333,0.937916666666667
+"weak NRM boundary (absolute)",1000,0.686666666666667,0.768958333333333
+"weak NRM boundary (absolute)",2500,0.458125,0.490104166666667

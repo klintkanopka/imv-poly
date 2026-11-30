@@ -1,0 +1,4 @@
+"threshold","tables","items","items_poly","items_merged","items_poly_merged","tables_affected","items_dichotomized","items_dropped","responses","responses_recoded","share_recoded","tables_below_5_poly","null_items","null_items_merged"
+2,1568,38407,35189,823,814,176,29,10,79679780,837,1.05045470758077e-05,0,480,27
+5,1568,38407,35189,3110,3099,397,179,30,79679780,8517,0.000106890355369957,0,480,74
+10,1568,38407,35189,6237,6211,632,249,146,79679780,35440,0.000444780344524044,0,480,120
